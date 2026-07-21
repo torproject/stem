@@ -341,7 +341,7 @@ class Manual(object):
   :var str synopsis: brief tor command usage
   :var str description: general description of what tor does
 
-  :var collections.OrderedDict commandline_options: mapping of commandline arguments to their descripton
+  :var collections.OrderedDict commandline_options: mapping of commandline arguments to their description
   :var collections.OrderedDict signals: mapping of signals tor accepts to their description
   :var collections.OrderedDict files: mapping of file paths to their description
 
