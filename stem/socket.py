@@ -15,7 +15,9 @@ Tor...
 
 ::
 
-  import asyncio
+  from __future__ import annotations
+
+import asyncio
   import sys
 
   import stem.connection
